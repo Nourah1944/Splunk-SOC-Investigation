@@ -33,11 +33,10 @@ Key Findings
 * Initial severity classified as Medium.
 * Account compromise was not confirmed.
 
-Investigation Documentation
+## Investigation Documentation
 
-* Incident Investigation Report
-* SPL Investigation Queries
-
+- [Incident Investigation Report](Incident-%20Investigation-Report.md)
+- [SPL Investigation Queries](Investigation-Queries.md)
 ## Investigation Evidence
 
 ### Failed Login Analysis
